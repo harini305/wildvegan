@@ -1,0 +1,6 @@
+docs
+scripts
+.next-build
+.env*
+.vercel
+*.log
